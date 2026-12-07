@@ -8,7 +8,7 @@ import { createProxyMiddleware } from "http-proxy-middleware";
 const root = path.dirname(fileURLToPath(import.meta.url));
 const isProd = process.env.NODE_ENV === "production";
 const port = Number(process.env.PORT || 5173);
-const API_URL = process.env.API_URL || "http://localhost:5000";
+const API_URL = process.env.VITE_API_URL || "https://backend-nwig.onrender.com";
 
 const app = express();
 app.set("trust proxy", true);
