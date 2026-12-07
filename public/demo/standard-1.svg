@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+<defs>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4ede8"/><stop offset="1" stop-color="#cfdcd5"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ee"/><stop offset="1" stop-color="#eaf6f9"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".8"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="440" fill="url(#w)"/>
+<rect y="440" width="800" height="160" fill="#b9a07f"/>
+<rect y="434" width="800" height="12" fill="#f4f7f5"/>
+<rect y="446" width="800" height="14" fill="#000" opacity=".08"/>
+<ellipse cx="400" cy="535" rx="320" ry="42" fill="#7d9a8c" opacity=".5"/>
+<rect x="330" y="70" width="140" height="92" rx="4" fill="#fff"/><rect x="340" y="80" width="120" height="72" fill="#d9a066"/>
+<circle cx="378" cy="106" r="13" fill="#fff" opacity=".75"/><path d="M340 152 L388 118 L424 142 L442 128 L460 152Z" fill="#000" opacity=".2"/>
+<rect x="205" y="185" width="390" height="175" rx="18" fill="#5d7f70"/>
+<rect x="215" y="195" width="170" height="150" rx="10" fill="#fff" opacity=".06"/><rect x="415" y="195" width="170" height="150" rx="10" fill="#fff" opacity=".06"/>
+<rect x="185" y="345" width="430" height="100" rx="12" fill="#5d7f70"/>
+<rect x="195" y="325" width="410" height="105" rx="14" fill="#8fb0a2"/>
+<rect x="195" y="372" width="410" height="26" fill="#fff" opacity=".22"/>
+<rect x="238" y="296" width="130" height="56" rx="16" fill="#f6f9f7"/><rect x="432" y="296" width="130" height="56" rx="16" fill="#f6f9f7"/>
+<rect x="88" y="352" width="76" height="92" rx="6" fill="#5d7f70"/><rect x="636" y="352" width="76" height="92" rx="6" fill="#5d7f70"/>
+<rect x="96" y="364" width="60" height="3" fill="#fff" opacity=".25"/><rect x="644" y="364" width="60" height="3" fill="#fff" opacity=".25"/>
+<ellipse cx="126" cy="300" rx="70" ry="60" fill="url(#glow)"/>
+<rect x="122" y="320" width="8" height="30" fill="#4a4a4a"/><path d="M100 322 L152 322 L142 282 L110 282Z" fill="#fff3d6"/><ellipse cx="674" cy="300" rx="70" ry="60" fill="url(#glow)"/>
+<rect x="670" y="320" width="8" height="30" fill="#4a4a4a"/><path d="M648 322 L700 322 L690 282 L658 282Z" fill="#fff3d6"/>
+</svg>

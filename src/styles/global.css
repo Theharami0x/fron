@@ -1,0 +1,26 @@
+:root {
+  --ink: #17282e;
+  --mist: #e3ebe7;
+  --brass: #a8832f;
+  --paper: #fbfcfb;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Mulish", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.6; }
+a { color: inherit; }
+main { min-height: 70vh; }
+
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 5vw; border-bottom: 1px solid var(--mist); }
+.nav nav { display: flex; gap: 1.5rem; }
+.nav a { text-decoration: none; }
+.nav a.active { color: var(--brass); }
+.brand { font-family: var(--serif); font-size: 1.8rem; font-weight: 600; }
+
+.hero { padding: 12vh 5vw; max-width: 60rem; }
+.hero h1 { font-family: var(--serif); font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.05; margin: 0 0 1rem; font-weight: 500; }
+.status { color: var(--brass); }
+
+.footer { padding: 2rem 5vw; background: var(--ink); color: var(--mist); font-size: .9rem; }
+
+:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
