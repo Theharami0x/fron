@@ -30,7 +30,7 @@ export default function Rooms() {
             {hasDates ? " for your dates" : ". Choose dates to see what is available."}
           </p>
           <div className="room-grid">
-            {rooms.map((r) => <RoomCard key={r.id} room={r} query={query} />)}
+            {(Array.isArray(rooms)?rooms:[]).map((r) => <RoomCard key={r.id} room={r} query={query} />)}
           </div>
         </>
       )}
