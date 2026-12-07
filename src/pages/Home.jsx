@@ -19,7 +19,8 @@ export default function Home() {
   const config = useConfig();
   const h = hotelOf(config);
   const { data } = useData("/rooms");
-  const rooms = (data || []).slice(0, 3);
+  const safeData = Array.isArray(data)? data:(data?.rooms || data?.data || []);
+  const rooms = safeData.slice(0, 3);
   useSeo(pathname, { config });
 
   const hero = config.branding?.heroImage || "/hero-default.jpg";

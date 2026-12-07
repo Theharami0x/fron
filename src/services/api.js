@@ -1,5 +1,5 @@
-
-const BASE = "/api";
+const API_DOMAIN = import.meta.env.VITE_API_URL;
+const BASE = `${API_DOMAIN}/api`;
 
 const read = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
 
